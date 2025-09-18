@@ -1,0 +1,14 @@
+import { useSelector } from 'react-redux'
+import { Navigate, Outlet } from 'react-router-dom'
+
+const PrivateRoutes = () => {
+    // let auth = { 'token': false }
+
+    let token = useSelector(state => state.auth.token)
+
+    return (
+        token ? <Outlet /> : <Navigate to='/auth' />
+    )
+}
+
+export default PrivateRoutes
