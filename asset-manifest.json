@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cra-todo-list-with-auth/static/css/main.5f1aa993.css",
+    "main.js": "/cra-todo-list-with-auth/static/js/main.e5c7270a.js",
+    "index.html": "/cra-todo-list-with-auth/index.html",
+    "main.5f1aa993.css.map": "/cra-todo-list-with-auth/static/css/main.5f1aa993.css.map",
+    "main.e5c7270a.js.map": "/cra-todo-list-with-auth/static/js/main.e5c7270a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5f1aa993.css",
+    "static/js/main.e5c7270a.js"
+  ]
+}
